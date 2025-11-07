@@ -1,0 +1,11 @@
+CREATE TABLE PAISES (
+                        id BIGINT AUTO_INCREMENT PRIMARY KEY,
+                        nombre VARCHAR(100),
+                        codigo_iso CHAR(3),
+                        capital VARCHAR(100),
+                        poblacion BIGINT,
+                        superficie_km2 DOUBLE,
+                        moneda VARCHAR(50),
+                        idioma_principal VARCHAR(50),
+                        continente VARCHAR(30)
+)
