@@ -7,7 +7,7 @@ data class PaisRequest(
     @field:NotBlank val nombre: String,
     @field:NotBlank val codigoIso: String,
     @field:NotBlank val capital: String,
-    @field:Positive val poblacionMillones: Double, // millones
+    @field:Positive val poblacionMillones: Double,
     val superficieKm2: Double,
     val moneda: String,
     val idiomaPrincipal: String,

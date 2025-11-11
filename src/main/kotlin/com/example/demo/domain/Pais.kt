@@ -3,7 +3,7 @@ package com.example.demo.domain
 import jakarta.persistence.*
 
 @Entity
-@Table(name = "pais")
+@Table(name = "paises")
 data class Pais(
     @Id @GeneratedValue(strategy = GenerationType.IDENTITY)
     val id: Long? = null,
@@ -14,17 +14,13 @@ data class Pais(
     @Column(name = "codigo_iso", nullable = false, unique = true, length = 3)
     val codigoIso: String,
 
-    @Column(nullable = false)
     val capital: String,
-
-    @Column(nullable = false)
-    val poblacion: Long,  // en unidades reales
-
+    val poblacion: Long,
     @Column(name = "superficie_km2")
     val superficieKm2: Double,
-
     val moneda: String,
     @Column(name = "idioma_principal")
     val idiomaPrincipal: String,
     val continente: String
 )
+

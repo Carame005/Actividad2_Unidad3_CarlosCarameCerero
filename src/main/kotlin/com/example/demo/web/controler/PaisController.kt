@@ -1,4 +1,4 @@
-package com.example.demo.web.controler
+package com.example.demo.web.controller
 
 import com.example.demo.service.PaisService
 import com.example.demo.web.dto.PaisRequest
@@ -11,11 +11,12 @@ import java.net.URI
 
 @RestController
 @RequestMapping("/api/paises")
-class   PaisController(
+class PaisController(
     private val service: PaisService
 ) {
     @GetMapping
-    fun list(): List<PaisResponse> = service.list().map(PaisMapper::toResponse)
+    fun list(): List<PaisResponse> =
+        service.list().map(PaisMapper::toResponse)
 
     @GetMapping("/{id}")
     fun get(@PathVariable id: Long): PaisResponse =
